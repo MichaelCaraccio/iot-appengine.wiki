@@ -1,6 +1,22 @@
 # Links
+
+## TI - SensorTag
 ### Main - SensorTag2015
 * http://processors.wiki.ti.com/index.php/SensorTag2015
 
 ### CC2650 SensorTag User's Guide
 * Firmware Upgrade -> http://processors.wiki.ti.com/index.php/CC2650\_SensorTag\_User's\_Guide
+* http://www.myweathercenter.net/installing-a-new-firmware-for-ti-sensortag/
+### Old sensorTag
+* http://elinux.org/TI_SensorTag
+
+### Communication
+* http://blog.wia.io/
+
+## Zolertia Z1
+* Wiki
+* http://zolertia.sourceforge.net/wiki/index.php/Mainpage:Contiki
+
+### Code example
+* Zolertia IPv6/6LoWPAN Ubidots client
+* https://www.hackster.io/4348/zolertia-ipv6-6lowpan-ubidots-bcde84
