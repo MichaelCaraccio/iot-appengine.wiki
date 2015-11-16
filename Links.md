@@ -11,7 +11,7 @@
 * http://elinux.org/TI_SensorTag
 
 ### Communication
-* http://blog.wia.io/
+* http://blog.wia.io/ (même si c'est de la merde, je trouve l'idée intéréssante, mais pas pour ce projet)
 
 ## Zolertia Z1
 * Wiki
