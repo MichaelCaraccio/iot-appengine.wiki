@@ -11,6 +11,7 @@
 * http://elinux.org/TI_SensorTag
 
 ### Communication
+* http://www.embedded.com/electronics-blogs/embedded-cloud-talkers/4236873/How-to-setup-a-6LoWPAN-network
 * http://blog.wia.io/ (même si c'est de la merde, je trouve l'idée intéréssante, mais pas pour ce projet)
 
 ## Zolertia Z1
