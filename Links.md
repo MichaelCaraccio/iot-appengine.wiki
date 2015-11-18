@@ -17,6 +17,9 @@
 ### Upload new image on Sensortag via BLE
 * http://processors.wiki.ti.com/index.php/BLE_Device_Monitor_User_Guide
 
+### Contiki Sniffer
+* http://processors.wiki.ti.com/index.php/Contiki_sniffer
+
 ## Zolertia Z1
 * Wiki
 * http://zolertia.sourceforge.net/wiki/index.php/Mainpage:Contiki
