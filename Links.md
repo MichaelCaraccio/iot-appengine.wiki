@@ -14,6 +14,9 @@
 * http://www.embedded.com/electronics-blogs/embedded-cloud-talkers/4236873/How-to-setup-a-6LoWPAN-network
 * http://blog.wia.io/ (même si c'est de la merde, je trouve l'idée intéréssante, mais pas pour ce projet)
 
+### Upload new image on Sensortag via BLE
+* http://processors.wiki.ti.com/index.php/BLE_Device_Monitor_User_Guide
+
 ## Zolertia Z1
 * Wiki
 * http://zolertia.sourceforge.net/wiki/index.php/Mainpage:Contiki
