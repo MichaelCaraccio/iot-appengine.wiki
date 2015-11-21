@@ -6,4 +6,5 @@
 
 ## 21.11.2015
 
-- Premier commit du projet vide avec un première exemple de classe & ressource REST
+- Premier commit du projet vide avec un première exemple de classe & ressource REST.
+- Première ébauche de l'objet rprésentant un SensorTag.
