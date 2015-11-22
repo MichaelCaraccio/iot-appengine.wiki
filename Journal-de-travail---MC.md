@@ -9,6 +9,5 @@ J'ai peut-être trouvé quelque chose d'intéressant : https://github.com/contik
 Cela permet de convertir le sensortag en border-router (on ne veut pas ca, mais bon). Et donc de la faire communiquer en IPv6 avec 6lowpan des nodes. M
 
 Autre document sympa pour comprendre les bases du sujet : 
-* 
 * http://www.dees.unict.it/users/bando/files/wsn.pdf
 * http://zolertia.sourceforge.net/wiki/index.php/Mainpage:Contiki_apps
