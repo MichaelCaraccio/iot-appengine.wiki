@@ -44,8 +44,8 @@ _Version 1.0_
 
 ## JSON - PI
 
-{
-externalURL:string
-uUID:string
-friendlyName:string
-}
+    {
+    externalURL:string
+    uUID:string
+    friendlyName:string
+    }
