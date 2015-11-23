@@ -41,3 +41,11 @@ _Version 1.0_
 		Radio: '{{random("WIFI", "BLE")}}'
 	  }
 	]
+
+## JSON - PI
+
+{
+externalURL:string
+uUID:string
+friendlyName:string
+}
