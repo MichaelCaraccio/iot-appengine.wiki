@@ -14,7 +14,6 @@ _Version 1.0_
 	  '{{repeat(0, 3)}}',
 	  {
 		_id: '{{objectId()}}',
-		index: '{{index()}}',
 		guid: '{{guid()}}',
 		isActive: '{{bool()}}',
 		pressure: '{{floating(0, 4000, 2, "0.00")}}',
